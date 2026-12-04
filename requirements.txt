@@ -1,0 +1,12 @@
+from importlib.metadata import version
+
+libraries = [
+    "pandas",
+    "numpy",
+    "matplotlib",
+    "seaborn",
+    "scikit-learn"
+]
+
+for library in libraries:
+    print(f"{library}=={version(library)}")
